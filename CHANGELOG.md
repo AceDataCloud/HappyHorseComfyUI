@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 — 2026-12-06
+
+- Use the existing Happy Horse website artwork for the product icon.
+- Keep author packaging and Registry approval separate.
+
 ## 0.1.5 — 2026-12-03
 
 - Package the product icon and current first-key setup guide.
